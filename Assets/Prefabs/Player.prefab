@@ -7185,6 +7185,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd4e860086bd92a4d8588e1b3b9715b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _bloodParticles: {fileID: 4249909739878916700, guid: e42d746b598b973468b0c044aa899523,
+    type: 3}
 --- !u!199 &4079089539148511590
 ParticleSystemRenderer:
   serializedVersion: 6
